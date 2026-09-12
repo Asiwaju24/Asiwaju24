@@ -1,6 +1,6 @@
 # Taslim Olaniyan (Asiwaju24)
 
-Hi! I'm Taslim Olaniyan. I am a third-year Computer Science & Education student from the University Of Ilorin with a long-standing background in Python dating back to secondary school. I build backend systems, work on computer vision projects, design system architecture, and develop polished frontends when needed.
+Hi! I'm Taslim Olaniyan. I software developer with a long-standing background in Python dating back to secondary school. I build backend systems, work on computer vision projects, design system architecture, and develop polished frontends when needed.
 
 ---
 
@@ -27,7 +27,7 @@ Hi! I'm Taslim Olaniyan. I am a third-year Computer Science & Education student 
 - Requests, BeautifulSoup, Scrapy (extraction, data cleaning, automation)
 
 **Tools & DevOps**
-- Git, SQL, pandas, NumPy
+- Git, SQL, pandas, NumPy, Claude AI
 
 ---
 
