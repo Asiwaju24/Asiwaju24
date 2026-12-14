@@ -1,64 +1,44 @@
-# Taslim Olaniyan (Asiwaju24)
+# Taslim Olaniyan
 
-Hi! I'm Taslim Olaniyan. I software developer with a long-standing background in Python dating back to secondary school. I build backend systems, work on computer vision projects, design system architecture, and develop polished frontends when needed.
+**Software Developer · AI/ML Enthusiast · Final-Year Computer Science Student**
 
----
+I build practical software products, backend systems, and AI-powered applications. I began learning programming independently in 2020 and have since grown from Python fundamentals into full-stack development, computer vision, and machine learning.
 
-## About Me
-- Backend-focused software developer with 3+ years of experience building web applications using Python and Django.
-- Currently expanding my knowledge in Neural Networks to support my Computer Vision work
-- Strong foundation in REST API design, backend architecture, and collaborative development workflows.
-- Adept at translating business requirements into scalable server-side solutions and continuously expanding expertise in system architecture, computer vision, and data-driven applications.
-- Focus areas: Backend development, Computer Vision, Web Scraping, Cyber Security and full-stack prototyping
+I am currently a **final-year Computer Science student in the Department of Educational Technology at the University of Ilorin, Nigeria**. Alongside my studies, I contribute to real-world software projects and continue developing solutions that address practical problems.
 
 ---
 
-## Primary Tech Stack
-**Backend**
-- Django, Django REST Framework (API architecture, authentication, serializers)
+## What I Work With
 
-**Frontend**
-- React (component-driven design, hooks, state management)
+| Area | Technologies |
+| --- | --- |
+| Backend Development | Python, Django, Django REST Framework |
+| Frontend Development | JavaScript, React, HTML, CSS |
+| AI & Machine Learning | PyTorch, scikit-learn, Hugging Face |
+| Computer Vision | OpenCV, object detection, image processing |
+| Data & Automation | SQL, NumPy, pandas, web scraping |
+| Tools | Git, GitHub, REST APIs |
 
-**Machine Learning & Computer Vision**
-- PyTorch, HuggingFace, Yolo, OpenCV (model development, training workflows, inference pipelines)
+## Selected Projects
 
-**Web Scraping**
-- Requests, BeautifulSoup, Scrapy (extraction, data cleaning, automation)
+A few projects that represent the areas I work in:
 
-**Tools & DevOps**
-- Git, SQL, pandas, NumPy, Claude AI
+- **[ZIVAS](https://github.com/ZivasHQ)** — Learning management platform focused on supporting institutional learning and academic workflows.
+- **[WitzLMS](https://github.com/Asiwaju24/witzlms)** — Full-stack learning platform built with React and Django, with course, assignment, grading, and notification workflows.
+- **[Skillployment](https://github.com/Asiwaju24/skillployment)** — Django-based learning and enrolment platform with Paystack payment integration.
+- **[Computer Vision Projects](https://github.com/Asiwaju24/computer_vision)** — Python and OpenCV experiments covering face detection, recognition, motion detection, and related applications.
+- **[NLP Projects](https://github.com/Asiwaju24/Natural-language-project)** — Practical work with intent classification, chatbot development, sentiment analysis, and transformer-based translation.
+- **[AI Projects](https://github.com/Asiwaju24/AI-Projects)** — Earlier explorations in computer vision, face recognition, automation, and AI assistants.
 
----
+## Current Focus
 
-## Areas I Work On
-- Designing and building RESTful APIs with Django and DRF
-- Developing Computer Vision systems: detection, classification, OCR, and model integration
-- Delivering full-stack prototypes: scraping → data pipeline → models → APIs → frontends
-- Deploying models and backend services for demos or small-scale production environments
+- Building reliable backend services and full-stack applications.
+- Applying AI and machine learning to practical problems.
+- Exploring computer vision and natural language processing.
+- Improving software architecture, testing, and deployment practices.
 
----
+## Collaboration
 
-## Projects and Code Samples
-Visit my GitHub repositories for practical examples, including:
-- Django-based API services with authentication and CRUD operations
-- React applications that interact with backend APIs
-- PyTorch computer vision prototypes and training scripts
-- Automated web scrapers and structured data pipelines
+I am open to collaborating on backend engineering, full-stack development, AI/ML, and computer vision projects.
 
----
-
-## Learning Goals
-- Strengthen practical understanding of Neural Networks for CV applications
-- Improve deployment workflows and scalable inference setups
-- Enhance end-to-end system design skills, from data collection to production-ready interfaces
-
----
-
-## Collaboration and Contact
-I am open to collaborating on Computer Vision, backend engineering, and full-stack development projects.
-
-**Reach me at:**
-- GitHub: https://github.com/Asiwaju24  
-- Phone: +2348106265136
-- Email: olaniyanolaonipekun321@gmail.com
+**Connect with me:** [GitHub](https://github.com/Asiwaju24) · [Email](mailto:olaniyanolaonipekun321@gmail.com)
