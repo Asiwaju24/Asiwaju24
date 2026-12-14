@@ -19,16 +19,16 @@ I am currently a **final-year Computer Science student in the Department of Educ
 | Data & Automation | SQL, NumPy, pandas, web scraping |
 | Tools | Git, GitHub, REST APIs |
 
-## Selected Projects
+## Featured Projects
 
-A few projects that represent the areas I work in:
+These are the six projects I recommend highlighting on my profile:
 
-- **[ZIVAS](https://github.com/ZivasHQ)** — Learning management platform focused on supporting institutional learning and academic workflows.
-- **[WitzLMS](https://github.com/Asiwaju24/witzlms)** — Full-stack learning platform built with React and Django, with course, assignment, grading, and notification workflows.
-- **[Skillployment](https://github.com/Asiwaju24/skillployment)** — Django-based learning and enrolment platform with Paystack payment integration.
-- **[Computer Vision Projects](https://github.com/Asiwaju24/computer_vision)** — Python and OpenCV experiments covering face detection, recognition, motion detection, and related applications.
-- **[NLP Projects](https://github.com/Asiwaju24/Natural-language-project)** — Practical work with intent classification, chatbot development, sentiment analysis, and transformer-based translation.
-- **[AI Projects](https://github.com/Asiwaju24/AI-Projects)** — Earlier explorations in computer vision, face recognition, automation, and AI assistants.
+1. **[ZIVAS](https://github.com/ZivasHQ/zivas_production_backend)** — A learning management platform with institutional learning and academic workflows. See also the [frontend](https://github.com/ZivasHQ/zivas_production_frontend).
+2. **[WitzLMS](https://github.com/Asiwaju24/witzlms)** — Full-stack learning platform built with React and Django, including courses, assignments, grading, and notifications.
+3. **[Shopytics](https://github.com/Asiwaju24/shopytics)** — Shop-management system with point of sale, inventory, purchasing, customer accounts, and business reporting.
+4. **[FastTrack Logistics](https://github.com/Asiwaju24/fast_track)** — Django REST API for logistics operations, with background processing, webhooks, authentication, and reporting.
+5. **[Computer Vision Projects](https://github.com/Asiwaju24/computer_vision)** — Python and OpenCV work covering face detection, recognition, motion detection, and related applications.
+6. **[NLP Projects](https://github.com/Asiwaju24/Natural-language-project)** — Practical work with intent classification, chatbot development, sentiment analysis, and transformer-based translation.
 
 ## Current Focus
 
